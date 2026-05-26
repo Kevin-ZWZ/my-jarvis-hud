@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "command": "打开打开微信",
+    "action": "open_app",
+    "params": {
+      "app": "打开微信"
+    },
+    "timestamp": 1779600277217,
+    "processed": true,
+    "result": "正在启动 微信..."
+  },
+  {
+    "id": 2,
+    "command": "打打开网页",
+    "action": "open_url",
+    "params": {
+      "url": "https://www.google.com/search?q=%E7%BD%91%E9%A1%B5"
+    },
+    "timestamp": 1779600284203,
+    "processed": true,
+    "result": "正在打开链接"
+  }
+]
